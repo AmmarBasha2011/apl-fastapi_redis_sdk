@@ -1,20 +1,20 @@
 {
-  "name": "fastapi_redis_sdk",
-  "package": "fastapi-redis-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة fastapi_redis_sdk — مكتبة redis_fastapi للغة APL للغة APL",
-  "description": "مكتبة redis_fastapi للغة APL. كلمات عربية للغة APL تلف حزمة redis_fastapi.",
-  "entry": "fastapi_redis_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fastapi-redis-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fastapi_redis_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_redis_sdk"
+ "name": "fastapi_redis_sdk",
+ "package": "fastapi-redis-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة fastapi_redis_sdk للغة APL",
+ "description": "مكتبة redis_fastapi للغة APL. كلمات عربية للغة APL تلف حزمة redis_fastapi.",
+ "entry": "fastapi_redis_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fastapi-redis-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fastapi_redis_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_redis_sdk"
 }
